@@ -1,0 +1,2 @@
+- [cmake add_library](https://cmake.org/cmake/help/v3.0/command/add_library.html)
+- [cmake vc bug](https://gitlab.kitware.com/cmake/cmake/issues/16931)
