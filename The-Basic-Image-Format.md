@@ -16,7 +16,5 @@
 
 ### how to store the pixel values
 - You can select the **color space** and the **data type** used. 
-  > - The color space refers to how we combine color components in order to code a given color. The simplest one is the gray scale where the colors at our disposal are black and white. The combination of these allows us to create many shades of gray.
-
-For colorful ways we have a lot more methods to choose from. Each of them breaks it down to three or four basic components and we can use the combination of these to create the others. 
-The most popular one is RGB, mainly because this is also how our eye builds up colors. Its base colors are red, green and blue. To code the transparency of a color sometimes a fourth element: alpha (A) is added.
+  > - The color space refers to how we combine color components in order to code a given color.
+  > - The possible data type is char, float or double.
