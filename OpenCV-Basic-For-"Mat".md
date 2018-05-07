@@ -5,7 +5,7 @@
   >   - the method used for storing, at which address is the matrix stored, and so on
   > - a pointer to the matrix containing **the pixel values** (taking any dimensionality depending on the method chosen for storing) . 
   >   - The matrix header size is constant, however the size of the matrix itself is variable.
-
+- Mat store **RGB as BGR**.
 - Image processing algorithms are quite computational heavy. 
 - It is unnecessary copies of potentially large images that decreases the speed of program by making.
 - OpenCV uses a **reference counting** system to Solve the problem. 
@@ -14,7 +14,7 @@
   > - OpenCV provides the **clone() and copyTo()** functions to **copy the matrix** itself.
   > - The **assignment operator** and the **copy constructor** only copies **the header**.
 
-### how to store the pixel values
+### How to store the pixel values
 - You can select the **color space** and the **data type** used. 
   > - The color space refers to how we combine color components in order to code a given color.
   > - The possible data type is char, float or double.
