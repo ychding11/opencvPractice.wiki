@@ -7,7 +7,8 @@
   > - **pointer** to the matrix containing **the pixel values**.
   >   - The matrix header size is constant, however the size of the matrix itself is variable.
 - Mat store **RGB as BGR**.
-- It is unnecessary copies of potentially large images that decreases the speed of program by making.
+- Concept of ROI(range of interest)
+- It is unnecessary copies of potentially large images that decreases the speed of program.
 - OpenCV uses a **reference counting** system to Solve the problem. 
   > - each Mat object has its own header, however the matrix may be shared between two instance.
   > - copy operators will only copy **the headers and the pointer** to the large matrix, not the data itself.
