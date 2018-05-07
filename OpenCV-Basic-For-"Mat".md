@@ -16,10 +16,13 @@
   > - The **assignment operator** and the **copy constructor** only copies **the header**.
 - [Core API list](https://docs.opencv.org/2.4/modules/core/doc/core.html)
 - What's the difference between **Mat** and **Mat3f** ?
+
 ### sample code
 - access Mat's element
   > `patch1.at<cv::Vec3b>(i, j) = cv::Vec3b(255, 0, 0);`    
   > `patch2.at<cv::Vec3b>(i, j) = cv::Vec3b(0, 0, 255);`
+- [cv::norm](https://docs.opencv.org/2.4/modules/core/doc/operations_on_arrays.html#norm)
+  > - `cv::norm(patch1, patch2)`
 
 ### How to store the pixel values
 - You can select the **color space** and the **data type** used. 
