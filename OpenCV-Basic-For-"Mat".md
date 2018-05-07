@@ -14,6 +14,11 @@
   > - copy operators will only copy **the headers and the pointer** to the large matrix, not the data itself.
   > - OpenCV provides the **clone() and copyTo()** functions to **copy the matrix** itself.
   > - The **assignment operator** and the **copy constructor** only copies **the header**.
+- [Core API list](https://docs.opencv.org/2.4/modules/core/doc/core.html)
+### sample code
+- access Mat's element
+  > `patch1.at<cv::Vec3b>(i, j) = cv::Vec3b(255, 0, 0);`    
+  > `patch2.at<cv::Vec3b>(i, j) = cv::Vec3b(0, 0, 255);`
 
 ### How to store the pixel values
 - You can select the **color space** and the **data type** used. 
