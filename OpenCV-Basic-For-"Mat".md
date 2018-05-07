@@ -1,12 +1,12 @@
 ## Mat
+- Image processing algorithms are quite computational heavy. 
 - Mat is basically a class with two data parts:
-  > - the matrix header 
+  > - **matrix header** 
   >   - the size of the matrix, 
   >   - the method used for storing, at which address is the matrix stored, and so on
-  > - a pointer to the matrix containing **the pixel values** (taking any dimensionality depending on the method chosen for storing) . 
+  > - **pointer** to the matrix containing **the pixel values**.
   >   - The matrix header size is constant, however the size of the matrix itself is variable.
 - Mat store **RGB as BGR**.
-- Image processing algorithms are quite computational heavy. 
 - It is unnecessary copies of potentially large images that decreases the speed of program by making.
 - OpenCV uses a **reference counting** system to Solve the problem. 
   > - each Mat object has its own header, however the matrix may be shared between two instance.
