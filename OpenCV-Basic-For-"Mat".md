@@ -1,3 +1,10 @@
+### [Vec](https://docs.opencv.org/2.4/modules/core/doc/basic_structures.html#vec)
+`typedef Vec<uchar, 2> Vec2b;`    
+`typedef Vec<short, 2> Vec2s;`    
+`typedef Vec<int, 2> Vec2i;`    
+`typedef Vec<float, 2> Vec2f;`    
+`typedef Vec<double, 2> Vec2d;`    
+
 
 ## [Mat](https://docs.opencv.org/2.4/modules/core/doc/basic_structures.html#mat)
 - Image processing algorithms are quite computational heavy. 
